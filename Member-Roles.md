@@ -5,7 +5,7 @@
 - [x] Finish main bootstrapping of twitter
 - [x] Add some extra features
 
-### May 2nd
+### May 3rd
 
 - [ ] Add a "search by user" and "search by hashtag" feature
 
@@ -17,7 +17,7 @@
 - [x] Start GitHub repo
 - [x] Push initial code
 
-### May 2nd
+### May 3rd
 
 - [ ] Finish GutHub repo
 - [ ] Start "About" page on website
@@ -30,6 +30,6 @@
 - [x] Start GitHub repo
 - [x] Brainstorm ideas for assignment
 
-### May 2nd
+### May 3rd
 
 - [ ] Start members page
