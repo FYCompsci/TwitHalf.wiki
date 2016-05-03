@@ -8,6 +8,7 @@
 ### May 3rd
 
 - [ ] Add a "search by user" and "search by hashtag" feature
+- [ ] Add "search by all" feature
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
