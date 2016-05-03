@@ -1,5 +1,5 @@
-# "Matthew "Based Lord" Wang
+## Fire Coder | Matthew "Based Lord" Wang
 
-# Aidan "Charlemagne Tha GOD" Heney
+## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
-# Saeed "Yung Thug" Khan
+## php student u_u | Saeed "Yung Thug" Khan
