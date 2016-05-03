@@ -7,8 +7,10 @@
 
 ### May 3rd
 
-- [ ] Add "search by user" and "search by hashtag" feature
+- [x] Add "search by user" and "search by hashtag" feature
 - [ ] Add "search by all" feature
+- [ ] Add a user image feature with randomized faces
+- [ ] Add customizable user bio page
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
