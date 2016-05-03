@@ -1,5 +1,5 @@
-### **Matthew "Based Lord" Wang**
+# "Matthew "Based Lord" Wang
 
-### **Aidan "Charlemagne Tha GOD" Heney**
+# Aidan "Charlemagne Tha GOD" Heney
 
-### **Saeed "Yung Thug" Khan**
+# Saeed "Yung Thug" Khan
