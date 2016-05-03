@@ -12,5 +12,7 @@
 * Have an about page teaching people how to use "The Buzz"
 * Have a register and login feature
 * Have a logout feature 
+* Customizable bio for each user
+* Randomized profile pictures based on username
 
 
