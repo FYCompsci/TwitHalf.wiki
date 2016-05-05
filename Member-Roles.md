@@ -18,6 +18,7 @@
 - [ ] Add report button
 - [ ] Add delete button for people's own posts
 - [ ] Add rebuzz button
+- [ ] Add word count to buzzes
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
