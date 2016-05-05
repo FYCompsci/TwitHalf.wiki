@@ -12,6 +12,12 @@
 - [x] Add user image feature with randomized faces
 - [ ] Add customizable user bio page
 
+### May 5th
+
+- [ ] Add like button
+- [ ] Add report button
+- [ ] Add feature for person to remove their own posts
+
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
 ### April 29th
@@ -22,9 +28,14 @@
 
 ### May 3rd
 
-- [ ] Finish GutHub repo
+- [x] Finish GutHub repo
 - [ ] Start "About" page on website
-- [ ] Start burndown chart
+- [x] Start burndown chart
+
+### May 5th
+
+- [ ] Start "About" page on website
+- [ ] Continue working on burndown chart
 
 ## php student u_u | Saeed "Yung Thug" Khan
 
@@ -35,4 +46,8 @@
 
 ### May 3rd
 
-- [ ] Start members page
+- [x] Start members page
+
+### May 5th
+
+- [ ] Finish members page
