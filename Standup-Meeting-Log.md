@@ -8,3 +8,6 @@
 * Assigned group roles
 * Discussed future plans for "The Buzz"
 * Discussed each member's role in completing aspects of "The Buzz" for next class
+
+## May 5th
+* 
