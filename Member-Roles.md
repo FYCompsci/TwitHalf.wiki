@@ -16,7 +16,8 @@
 
 - [ ] Add like button
 - [ ] Add report button
-- [ ] Add feature for person to remove their own posts
+- [ ] Add delete button for people's own posts
+- [ ] Add reply button
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
