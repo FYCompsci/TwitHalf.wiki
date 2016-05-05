@@ -8,6 +8,8 @@
 * Assigned group roles
 * Discussed future plans for "The Buzz"
 * Discussed each member's role in completing aspects of "The Buzz" for next class
+* Created accounts
 
 ## May 5th
-* 
+* Discussed plans for today
+* Reviewed what we have accomplished
