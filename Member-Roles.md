@@ -17,7 +17,7 @@
 - [ ] Add like button
 - [ ] Add report button
 - [ ] Add delete button for people's own posts
-- [ ] Add reply button
+- [ ] Add rebuzz button
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
