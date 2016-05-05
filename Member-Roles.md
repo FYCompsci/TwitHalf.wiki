@@ -16,7 +16,7 @@
 
 - [ ] Add like button
 - [ ] Add report button
-- [ ] Add delete button for people's own posts
+- [x] Add delete button for people's own posts
 - [ ] Add rebuzz button
 - [ ] Add word count to buzzes
 
