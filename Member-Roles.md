@@ -8,17 +8,19 @@
 ### May 3rd
 
 - [x] Add "search by user" and "search by hashtag" feature
-- [ ] Add "search by all" feature
 - [x] Add user image feature with randomized faces
-- [ ] Add customizable user bio page
+- [x] Add customizable user bio page
 
 ### May 5th
 
-- [ ] Add like button
+- [x] Add like button
 - [ ] Add report button
 - [x] Add delete button for people's own posts
 - [ ] Add rebuzz button
 - [ ] Add word count to buzzes
+
+### May 9th
+- [ ] Add follower/following
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
@@ -37,7 +39,12 @@
 ### May 5th
 
 - [ ] Start "About" page on website
-- [ ] Continue working on burndown chart
+- [x] Continue working on burndown chart
+
+### May 9th
+
+- [ ] Finish "About page on website
+- [ ] Finish burndown chart
 
 ## php student u_u | Saeed "Yung Thug" Khan
 
@@ -51,5 +58,9 @@
 - [x] Start members page
 
 ### May 5th
+
+- [ ] Finish members page
+
+### May 9th
 
 - [ ] Finish members page
