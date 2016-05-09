@@ -13,3 +13,6 @@
 ## May 5th
 * Discussed plans for today
 * Reviewed what we have accomplished
+
+## May 9th
+* Discussed plans for today
