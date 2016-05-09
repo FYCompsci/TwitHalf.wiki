@@ -20,7 +20,7 @@
 - [ ] Add word count to buzzes
 
 ### May 9th
-- [ ] Add follower/following
+- [x] Add follower/following
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
