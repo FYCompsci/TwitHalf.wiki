@@ -14,5 +14,7 @@
 * Have a logout feature 
 * Customizable bio for each user
 * Randomized profile pictures based on username
+* Follower/Following
+* Customizable bio
 
 
