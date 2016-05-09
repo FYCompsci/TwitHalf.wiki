@@ -59,8 +59,8 @@
 
 ### May 5th
 
-- [ ] Finish members page
+- [x] Finish members page
 
 ### May 9th
 
-- [ ] Finish members page
+- [x] Finish members page
