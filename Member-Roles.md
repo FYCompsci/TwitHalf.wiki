@@ -43,7 +43,7 @@
 
 ### May 9th
 
-- [ ] Finish "About page on website
+- [ ] Finish "About" page on website
 - [ ] Finish burndown chart
 
 ## php student u_u | Saeed "Yung Thug" Khan
