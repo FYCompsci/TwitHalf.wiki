@@ -16,3 +16,7 @@
 
 ## May 9th
 * Discussed plans for today
+
+## May 11th
+* Discussed plans for today
+* Reviewed what we have done so far
