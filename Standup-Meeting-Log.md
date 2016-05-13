@@ -20,3 +20,8 @@
 ## May 11th
 * Discussed plans for today
 * Reviewed what we have done so far
+
+May 13th
+* Final scrum!
+* Discussed plans for day
+* Retrospective
