@@ -23,10 +23,13 @@
 - [x] Add follower/following
 - [x] Finish top function
 
-### Wednesday May 11th
-- [ ] Search by user
+### May 11th
+- [x] Search by user
 - [ ] Sort by followers
 - [ ] Maybe reply function
+
+### May 13th
+- [ ] Comment code
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
@@ -54,9 +57,13 @@
 
 ### May 11th
 
-- [ ] Finish burndown chart
-- [ ] Assist Saeed on finishing about page
+- [x] Get up to date with burndown chart
+- [x] Assist Saeed on finishing about page
 - [ ] Work on presentation
+
+### May 13th
+- [ ] Finish burndown chart
+- [ ] Finish about page with Saeed
 
 ## php student u_u | Saeed "Yung Thug" Khan
 
@@ -76,9 +83,13 @@
 ### May 9th
 
 - [x] Finish members page
-- [ ] Creating layout for report page
+- [x] Creating layout for report page
 
 ### May 11th
 
-- [ ] Finish layout for report page
+- [x] Finish layout for report page
 - [ ] Finish About page
+
+### May 13th
+
+- [ ] Finish about page
