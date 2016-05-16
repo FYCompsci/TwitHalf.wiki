@@ -53,16 +53,16 @@
 ### May 9th
 
 - [ ] Finish "About" page on website
-- [ ] Finish burndown chart
+- [x] Finish burndown chart
 
 ### May 11th
 
 - [x] Get up to date with burndown chart
 - [x] Assist Saeed on finishing about page
-- [ ] Work on presentation
+- [x] Work on presentation
 
 ### May 13th
-- [ ] Finish burndown chart
+- [x] Finish burndown chart
 - [ ] Finish about page with Saeed
 
 ## php student u_u | Saeed "Yung Thug" Khan
