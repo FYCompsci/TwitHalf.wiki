@@ -29,7 +29,7 @@
 - [ ] Maybe reply function
 
 ### May 13th
-- [ ] Comment code
+- [x] Comment code
 
 ## Scrum Master | Aidan "Charlemagne Tha GOD" Heney
 
