@@ -52,7 +52,7 @@
 
 ### May 9th
 
-- [ ] Finish "About" page on website
+- [x] Finish "About" page on website
 - [x] Finish burndown chart
 
 ### May 11th
@@ -63,7 +63,7 @@
 
 ### May 13th
 - [x] Finish burndown chart
-- [ ] Finish about page with Saeed
+- [x] Finish about page with Saeed
 
 ## php student u_u | Saeed "Yung Thug" Khan
 
@@ -88,8 +88,8 @@
 ### May 11th
 
 - [x] Finish layout for report page
-- [ ] Finish About page
+- [x] Finish About page
 
 ### May 13th
 
-- [ ] Finish about page
+- [x] Finish about page
